@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berenice - Audio Book</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: "Playfair Display", serif;
+        background-color: #0C0C0C;
+        color: #E7F2EF;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #481E14;
+        padding: 25px;
+        border-bottom: 5px solid #F2613F;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 2.5em;
+    }
+
+    p {
+        margin: 8px 0 0;
+        font-size: 1.1em;
+    }
+
+    main {
+        margin-top: 40px;
+        padding: 0 20px;
+    }
+
+    /* Contenedor responsivo para el video */
+    .video-container {
+        position: relative;
+        width: 80%;
+        max-width: 850px;
+        margin: 0 auto;
+        padding-bottom: 45%; /* relación para YouTube */
+        height: 0;
+        border: 5px solid #F2613F;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(225, 242, 239, 0.2);
+        overflow: hidden;
+    }
+
+    .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    footer {
+        background-color: #481E14;
+        padding: 20px;
+        margin-top: 50px;
+        font-size: 14px;
+        color: #E7F2EF;
+    }
+
+    /* --- RESPONSIVE PARA CELULAR --- */
+    @media (max-width: 600px) {
+
+        header {
+            padding: 18px;
+        }
+
+        h1 {
+            font-size: 1.8em;
+        }
+
+        p {
+            font-size: 1em;
+        }
+
+        main {
+            margin-top: 25px;
+            padding: 0 10px;
+        }
+
+        .video-container {
+            width: 95%;
+            border-width: 3px;
+            padding-bottom: 55%;
+        }
+
+        footer {
+            font-size: 12px;
+            padding: 15px;
+        }
+    }
+</style>
+
+</head>
+<body>
+    <header>
+        <h1>BERENICE</h1>
+        <p>Audiolibro Inglés</p>
+    </header>
+
+    <main>
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/KB0lt5zwroo"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 22 Productions</p>
+    </footer>
+</body>
+</html>
